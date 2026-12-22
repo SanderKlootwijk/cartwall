@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cartwall.sanderklootwijk\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 20:48+0000\n"
+"POT-Creation-Date: 2026-12-22 15:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../qml/Main.qml:90
+#: ../qml/Main.qml:92
 msgid "Empty cartwall"
 msgstr ""
 
-#: ../qml/pages/AboutPage.qml:27 ../qml/pages/SettingsPage.qml:125
+#: ../qml/pages/AboutPage.qml:27 ../qml/pages/SettingsPage.qml:158
 msgid "About"
 msgstr ""
 
@@ -156,13 +156,17 @@ msgid "This cartwall is empty. Enter edit mode to add new buttons."
 msgstr ""
 
 #: ../qml/pages/SettingsPage.qml:73
-msgid "Theme"
+msgid "Theme and display"
 msgstr ""
 
 #: ../qml/pages/SettingsPage.qml:97
 msgid "System"
 msgstr ""
 
-#: ../qml/pages/SettingsPage.qml:143
+#: ../qml/pages/SettingsPage.qml:119
+msgid "Prevent screen from turning off"
+msgstr ""
+
+#: ../qml/pages/SettingsPage.qml:176
 msgid "About this app"
 msgstr ""

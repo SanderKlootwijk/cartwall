@@ -21,6 +21,7 @@ import QtQuick.Layouts 1.3
 import Qt.labs.settings 1.0
 import QtQuick.LocalStorage 2.7
 import QtMultimedia 5.12
+import QtSystemInfo 5.5
 import "components"
 import "pages"
 
@@ -58,6 +59,7 @@ MainView {
         id: settings
 
         property int theme: 0
+        property bool keepScreenOn: false
 
         property int currentCartwallId: 1
         property string currentCartwallPrettyName
@@ -92,6 +94,20 @@ MainView {
         }
 
         initializeCartwall()
+    }
+
+    // Screensaver
+    ScreenSaver {
+        id: screenSaver
+
+        screenSaverEnabled: {
+            if (Qt.application.state === Qt.ApplicationActive && settings.keepScreenOn === true) {
+                false
+            }
+            else {
+                true
+            }
+        }
     }
 
     // PageStack

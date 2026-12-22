@@ -70,7 +70,7 @@ Page {
                         leftMargin: units.gu(2)
                     }
                     
-                    text: i18n.tr("Theme") + ":"
+                    text: i18n.tr("Theme and display") + ":"
 
                     color: theme.palette.normal.backgroundSecondaryText
                     font.bold: true
@@ -100,6 +100,39 @@ Page {
 
                     Component.onCompleted: selectedIndex = settings.theme
                 }   
+            }
+
+            ListItem {
+                id: screenSaverListItem
+
+                onClicked: autoPlaySwitch.checked ? autoPlaySwitch.checked = false : autoPlaySwitch.checked = true
+
+                Label {
+                    width: parent.width - units.gu(10)
+
+                    anchors {
+                        verticalCenter: parent.verticalCenter
+                        left: parent.left
+                        leftMargin: units.gu(2)
+                    }
+                    
+                    text: i18n.tr("Prevent screen from turning off")
+
+                    elide: Text.ElideRight
+                }
+
+                Switch {
+                    id: screenSaverSwitch
+
+                    checked: settings.keepScreenOn
+                    onCheckedChanged: settings.keepScreenOn = checked
+                    
+                    anchors {
+                        verticalCenter: parent.verticalCenter
+                        right: parent.right
+                        rightMargin: units.gu(2)
+                    } 
+                }
             }
 
             ListItem {
