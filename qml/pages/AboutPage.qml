@@ -79,7 +79,7 @@ Page {
                         bottom: units.gu(2)
                     }
 
-                    title.text: i18n.tr("Cartwall - Test")
+                    title.text: i18n.tr("Cartwall")
                     title.font.pixelSize: units.gu(3)
                     title.color: theme.palette.normal.backgroundText
                     title.horizontalAlignment: Text.AlignHCenter
